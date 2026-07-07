@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+   body{
+    margin: 0px;
+   }
+
+   nav{ 
+    background : black;
+    color:white;
+    display : flex ;
+    align-items:  center;
+    justify-content: space-around;
+    padding: 20px,0%,20px,0%;
+    position :sticky;
+    top:0px;
+    
+   }
+   .role{
+   display : flex ;
+   align-items: center;
+   line-height: 0.4;
+ ;
+
+   }
+   .role img{
+    width: 60px;
+    height: 60px;
+    margin-right: 30px;
+    
+   }
+   .nav-links{
+    width: 45%;
+    display: flex;
+    justify-content: space-evenly;
+   }
+   
+   .about-actions{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+   }
+
+   .nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.4rem;
+   }
+
+   .about-container{
+    background-color: rgba(0, 0, 0, 0.892);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 30px;
+    line-height: 1.5;
+    align-items: center;
+   }
+   .about{
+    line-height: 1.5;
+    
+   }
+   
+   .title{
+    font-size: 3rem;
+    
+   }
+   .description{
+    font-size: 2.5rem;
+   }
+   .hobby{
+    font-size: 1.5rem;
+    color: grey;
+    margin-bottom: 5%;
+   }
+   .project-links, .download-cv{
+    background-color: green;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: white;
+    padding: 15px 20px;
+    
+   }
+   .download-cv{
+    background-color: transparent;
+    border: 1px solid white;
+   }
+
+   .DO{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 20px;
+   }
+
+   .services{
+    background-color: rgba(0, 0, 0, 0.92);
+    color: white;
+    padding: 30px 20px;
+   }
+
+   .services h1{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 24px;
+   }
+
+   .services-grid{
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    margin: 10px 0 0;
+    padding: 0;
+   }
+
+   .service-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 15%;
+    width: 15%;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    padding: 20px 20px;
+    margin-right: 10px;
+    min-height: 280px;
+    line-height: 1.7;
+    gap: 18px;
+   }
+
+   
+
+   .service-card h3{
+    margin: 0 0 10px;
+    font-size: 1.6rem;
+    text-align: left;
+   }
+
+   .service-card p{
+    color: #c7c7c7;
+    line-height: 2.5;
+    margin: 10px 0;
+    text-align: center;
+    font-size: 1.6rem;
+   }
+
+   .service-card i{
+    font-size: 1.7rem;
+    color: #45d088;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background-color: rgba(69, 208, 136, 0.12);
+   }
+
+   .projects{
+            background-color: rgba(0, 0, 0, 0.899);
+            color: white;
+            padding: 20px;
+        }
+        .projects h1{
+            text-align: center;
+        }
+        .cards{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .card{
+            width: 30%;
+            border: 1px solid rgba(128, 128, 128, 0.548);
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .card img{
+            width: 100%;
+        }
+        .card p{
+            color: grey;
+            margin-bottom: 10%;
+        }
+        .card button{
+            background-color: inherit;
+            padding: 20px;
+            width: 40%;
+            border-radius: 5px;
+            border: 1px solid white;
+        }
+        .card button>a{
+            color: green;
+            text-decoration: none;
+            font-size: 1.2rem;
+            
+        }
+       .education{
+            background-color: black;
+            color: white;
+            padding: 20px 5%;
+            text-align: center;
+        }
+
+        .education table {
+            width: 100%;
+        }
+
+        .table-header {
+            background-color: #488e32;
+        }
+
+        .education table,
+        .education tr,
+        .education td,
+        .education th {
+            border: 1px solid rgba(255, 255, 255, 0.657);
+            border-collapse: collapse;
+            padding: 15px;
+        }
+        .AC{
+            background-color: rgba(0, 0, 0, 0.899);
+            color: white;
+            padding: 10px 5%;
+             display: flex;
+             justify-content: space-around;
+             text-align: left;
+             
+        }
+        
+        .achievements ul{
+            list-style-type: none;
+        }
+        .AC i{
+            color: green;
+            margin-right: 10px;
+            line-height: 1.5;
+        }
+        .AC a{
+            color: white;
+            text-decoration: none;
+        }
+
+         .declare{
+            background-color: black;
+            color: white;
+            padding: 20px 5%;
+         }
+            .container{
+                display: flex;
+                justify-content: space-between;
+                border: 1px solid rgba(245, 245, 245, 0.497);
+                padding: 20px;
+                border-radius: 8px;
+            }
+            #signature{
+                text-align: right;
+                position: relative;
+            }
+            #signature::after{
+                content: "";
+                position: absolute;
+                left: 8px;
+                top: -10px;
+                width: 90%;
+                height: 2px;
+                background-color: #488e32;
+            }
+
+           @media screen and (max-width: 768px) {
+            nav {
+               
+                fiex-wrap: wrap;
+            }
+            .nav-links {
+               
+                justify-content:fiex-start;
+               flex-wrap: wrap;
+               
+            }
+
+            .services-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            .service-card {
+                width: 80%;
+                margin-bottom: 20px;
+            }
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 80%;
+                margin-bottom: 20px;
+            }
+            .AC {
+                flex-direction: column;
+                align-items: center;
+            } 
+              
+        }
+</style>
+</head>
+<body>
+    <nav>
+        <div class="role">
+             <img src="https://image.pngaaa.com/503/4169503-middle.png" alt="middle" width="10%"/>
+
+             <div>
+             <h2>Kondepati Ratan</h2>
+             <p>full stack developer</p>
+             </div>
+
+
+        </div>
+        <div class="nav-links">
+            <a href="">About me</a>|
+            <a href="">Achievements</a>|
+            <a href="">Education</a>|
+            <a href="">Projects</a>|
+            <a href="">Contact</a>
+
+        </div>
+    
+    </nav >
+
+    <div class=" about-container">
+        <div class="about">
+            <h1 class="title"> Hi, I'm <span style="color:green;">kondepati ratan</span></h1>
+            <p class="description">I bulid  simple and clean web</p>
+            <p class ="hobby"> I am a passionate full stack developer with experience in building scalable web applications. </p>
+            <div class="about-actions">
+    <a href="" class="project-links">viewproject</a>
+      <a href="" class="download-cv"><i class="fa-solid fa-download"></i></i>download</a>
+ </div>
+</div>
+ 
+  <img src="./ratan.jpg" alt="ratan" width="20%">
+        
+    </div>
+   
+
+    <div class="services">
+       <h1 class="DO">What I Do</h1>
+       <div class="services-grid">
+         <div class="service-card">
+           <i class="fa-solid fa-desktop"></i>
+           <h3>Web Design</h3>
+           <p>Design clean and attractive websites that provide great user experience.</p>
+         </div>
+         <div class="service-card">
+           <i class="fa-solid fa-code"></i>
+           <h3>Development</h3>
+           <p>Build responsive and functional websites using modern technologies.</p>
+         </div>
+         <div class="service-card">
+           <i class="fa-solid fa-palette"></i>
+           <h3>UI/UX Design</h3>
+           <p>Create simple and user-friendly designs that look great on all devices.</p>
+         </div>
+         <div class="service-card">
+           <i class="fa-solid fa-chart-line"></i>
+           <h3>SEO & Analytics</h3>
+           <p>Improve website visibility and track performance with smart strategies.</p>
+         </div>
+         <div class="service-card">
+           <i class="fa-solid fa-rocket"></i>
+           <h3>Performance</h3>
+           <p>Optimize website speed and ensure smooth performance for every visitor.</p>
+         </div>
+       </div>
+    </div>
+
+    <div class="projects">
+        <h1>Projects</h1>
+        <div class="cards">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGHIhTsj2tsrIpk6yoCpPCcdobJAUgWKSzunpES10SOkpV51Z-DBT-vHw&s=10" alt="">
+                <h3>Project 1: E-commerce Website</h3>
+                <p> Implemented features such as product catalog, shopping cart, and payment integration.</p>
+                <button><a href="">view_project</a></button>
+                </div>
+
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGHIhTsj2tsrIpk6yoCpPCcdobJAUgWKSzunpES10SOkpV51Z-DBT-vHw&s=10" alt="">
+                <h3>Project 2: Social Media Platform</h3>
+                <p>Developed a social media platform with real-time messaging and user profile management features.</p>
+                <button><a href="">view_project</a></button>
+            </div>
+                
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGHIhTsj2tsrIpk6yoCpPCcdobJAUgWKSzunpES10SOkpV51Z-DBT-vHw&s=10" alt="">
+                    <h3>Project 3: Task Management App</h3>
+                    <p>Developed a task management application with real-time updates and collaborative features.</p>
+                    <button><a href="">view_project</a></button>
+                </div>
+                
+
+              </div>
+    </div>
+
+     <div class="education"> 
+        <h2>Education</h2>
+        <table >
+            <tr class ="table-header">
+                <th>Degree</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>location</th>
+            </tr>
+            <tr>
+                <td>Bachelor of Technology in Computer Science</td>
+                <td>vit University</td>
+                <td>2026</td>
+                <td>amaravathi, india</td>
+            </tr>
+            <tr>
+                <td>Inter </td>
+                <td>tirumala college</td>
+                <td>2022</td>
+                <td>rajamundry, katheru</td>
+            </tr>
+      
+
+        </table>
+    </div>
+    <div class ="AC">
+<div class="achievements">
+        <h2>Achievements</h2>
+        <ul type="disc">
+            <li><i class="fa-solid fa-circle-check"></i>Completed several full stack development projects</li>
+            <li><i class="fa-solid fa-circle-check"></i>Received recognition for outstanding performance</li>
+            <li><i class="fa-solid fa-circle-check"></i>Contributed to open-source projects</li>
+            <li><i class="fa-solid fa-circle-check"></i>Participated in hackathons and coding competitions</li>
+        </ul>
+    </div>
+    
+    <div class="contact">
+        <h2>Contact</h2>
+        <div><i class="fa-regular fa-envelope-open"></i> Email : <a href="mailto:ratan.kondepati@example.com"target= "_blank">kondepati.ratan123@gmail.com</a></div>
+        <div> <i class="fa-brands fa-github"></i>github : <a href="https://github.com/kondepati-ratan" target="_blank">kondepati-ratan</a></div>
+        <div><i class="fa-brands fa-sistrix"></i> LinkedIn : <a href="https://www.linkedin.com/in/ratan-kondepati" target="_blank">ratan-kondepati</a></div>
+        <div><i class="fa-solid fa-location-crosshairs"></i> Location : rajamundry, Andhra Pradesh, India</div>
+        </div>
+        </div>
+
+        <footer class ="declare">
+           
+            <h1>Declaration</h1>
+            <div  class="container">
+            <p>I hereby declare that the information provided in this resume is true and correct to the best of my knowledge.</p>
+
+                                                                              <p   id="signature">                            -ratan kondepati</p>
+             </div>
+
+        </footer>
+           
+    
+
+</body>
+</html> 
